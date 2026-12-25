@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ahmad Hussain 👋
 
-<!--
-**ahmadhussainkhalid/ahmadhussainkhalid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer from Karachi, Pakistan. I test POS and web portal applications, and I build API and UI test automation with Python, Playwright and pytest.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Manual and automated testing of POS and web portal applications at Interpay
+- API testing with Postman and Bruno
+- Test automation with Playwright and pytest, API-first approach
+- Bug tracking and issue documentation
+
+## Skills
+
+Software Testing · Manual Testing · Test Automation · API Testing · Test Cases · Regression Testing · Functional Testing · Bug Tracking · SQL · Android Studio · Postman · Bruno · Front-End Development · Git · WordPress
+
+## Focus areas
+
+- API test automation for POS and portal systems
+- Calculation testing: tax, fees and discounts
+- Growing test automation coverage with Playwright and pytest
+
+## Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/ahmadhussainkhalid
+- Location: Karachi, Pakistan
